@@ -1,0 +1,118 @@
+Jul 21, 2025 3:53:13 PM org.example.view.LoginView start
+INFO: Application started.
+Jul 21, 2025 3:53:23 PM org.example.view.LoginView showWelcomeMenu
+INFO: User chose to login existing user
+Jul 21, 2025 3:54:25 PM org.example.view.LoginView start
+INFO: Application started.
+Jul 21, 2025 3:54:29 PM org.example.view.LoginView showWelcomeMenu
+INFO: User chose to login existing user
+Jul 21, 2025 3:54:41 PM org.example.controller.PostController getPostOfUserController
+INFO: given user's post is returned as List
+Jul 21, 2025 4:00:03 PM org.example.view.LoginView start
+INFO: Application started.
+Jul 21, 2025 4:00:06 PM org.example.view.LoginView showWelcomeMenu
+INFO: User chose to login existing user
+Jul 21, 2025 4:00:18 PM org.example.controller.PostController getPostOfUserController
+INFO: given user's post is returned as List
+Jul 21, 2025 4:02:11 PM org.example.view.LoginView start
+INFO: Application started.
+Jul 21, 2025 4:02:13 PM org.example.view.LoginView showWelcomeMenu
+INFO: User chose to login existing user
+Jul 21, 2025 4:02:33 PM org.example.controller.PostController getPostOfUserController
+INFO: given user's post is returned as List
+Jul 21, 2025 4:03:46 PM org.example.view.LoginView start
+INFO: Application started.
+Jul 21, 2025 4:03:48 PM org.example.view.LoginView showWelcomeMenu
+INFO: User chose to register as new user
+Jul 21, 2025 4:05:32 PM org.example.view.LoginView showWelcomeMenu
+INFO: User chose to login existing user
+Jul 21, 2025 4:07:55 PM org.example.controller.PostController getAllFeed
+INFO: requested All feeds through controller
+Jul 21, 2025 7:42:52 PM org.example.view.LoginView start
+INFO: Application started.
+Jul 21, 2025 7:43:15 PM org.example.view.LoginView showWelcomeMenu
+SEVERE: Number format exception occurred but handled
+Jul 21, 2025 7:43:15 PM org.example.view.LoginView showWelcomeMenu
+INFO: Invalid option is entered
+Jul 21, 2025 7:43:19 PM org.example.view.LoginView showWelcomeMenu
+INFO: User chose to login existing user
+Jul 21, 2025 7:44:04 PM org.example.dao.UserDaoImplementation getSimilarUsernames
+SEVERE: org.postgresql.util.PSQLException: ERROR: function similarity(character varying, character varying) does not exist
+  Hint: No function matches the given name and argument types. You might need to add explicit type casts.
+  Position: 51
+Jul 21, 2025 7:44:23 PM org.example.dao.UserDaoImplementation getSimilarUsernames
+SEVERE: org.postgresql.util.PSQLException: ERROR: function similarity(character varying, character varying) does not exist
+  Hint: No function matches the given name and argument types. You might need to add explicit type casts.
+  Position: 51
+Jul 21, 2025 7:44:51 PM org.example.dao.UserDaoImplementation getSimilarUsernames
+SEVERE: org.postgresql.util.PSQLException: ERROR: function similarity(character varying, character varying) does not exist
+  Hint: No function matches the given name and argument types. You might need to add explicit type casts.
+  Position: 51
+Jul 21, 2025 7:55:55 PM org.example.view.LoginView start
+INFO: Application started.
+Jul 21, 2025 7:56:03 PM org.example.view.LoginView showWelcomeMenu
+INFO: User chose to login existing user
+Jul 21, 2025 7:56:42 PM org.example.controller.PostController getPostOfUserController
+INFO: given user's post is returned as List
+Jul 21, 2025 9:16:34 PM org.example.view.LoginView start
+INFO: Application started.
+Jul 21, 2025 9:16:37 PM org.example.view.LoginView showWelcomeMenu
+INFO: User chose to login existing user
+Jul 21, 2025 9:17:23 PM org.example.view.ProfileView showOthersProfile
+INFO: kramkumarFollowing marina successful
+Jul 22, 2025 10:08:37 AM org.example.view.LoginView start
+INFO: Application started.
+Jul 22, 2025 10:08:55 AM org.example.view.LoginView showWelcomeMenu
+INFO: User chose to login existing user
+Jul 22, 2025 10:09:24 AM org.example.view.LoginView start
+INFO: Application started.
+Jul 22, 2025 10:09:25 AM org.example.view.LoginView showWelcomeMenu
+INFO: User chose to login existing user
+Jul 22, 2025 10:11:58 AM org.example.view.LoginView start
+INFO: Application started.
+Jul 22, 2025 10:11:59 AM org.example.view.LoginView showWelcomeMenu
+INFO: User chose to login existing user
+Jul 22, 2025 10:13:38 AM org.example.view.ProfileView showProfileMenu
+INFO: Profile updation started.
+Jul 22, 2025 10:13:43 AM org.example.view.ProfileView showProfileMenu
+INFO: Profile updated successfully
+Jul 22, 2025 10:14:14 AM org.example.view.LoginView showWelcomeMenu
+INFO: User chose to login existing user
+Jul 22, 2025 10:14:29 AM org.example.view.ProfileView showProfileMenu
+INFO: Follower count and list requested.
+Jul 22, 2025 10:14:35 AM org.example.view.ProfileView showProfileMenu
+INFO: Following count and list requested.
+Jul 22, 2025 10:14:35 AM org.example.view.ProfileView showProfileMenu
+INFO: Following count and list is got and displayed
+Jul 22, 2025 10:22:38 AM org.example.view.ProfileView showProfileMenu
+INFO: Follower count and list requested.
+Jul 22, 2025 10:22:38 AM org.example.view.ProfileView showProfileMenu
+INFO: Follower count and list is got and displayed
+Jul 22, 2025 10:28:06 AM org.example.view.LoginView start
+INFO: Application started.
+Jul 22, 2025 10:28:08 AM org.example.view.LoginView showWelcomeMenu
+INFO: User chose to login existing user
+Jul 22, 2025 10:28:27 AM org.example.controller.PostController getAllFeed
+INFO: requested All feeds through controller
+Jul 22, 2025 10:28:49 AM org.example.controller.PostController getPostOfUserController
+INFO: given user's post is returned as List
+Jul 22, 2025 10:37:11 AM org.example.view.LoginView start
+INFO: Application started.
+Jul 22, 2025 10:37:13 AM org.example.view.LoginView showWelcomeMenu
+INFO: User chose to login existing user
+Jul 22, 2025 9:37:19 PM org.example.view.LoginView start
+INFO: Application started.
+Jul 22, 2025 9:37:57 PM org.example.view.LoginView showWelcomeMenu
+INFO: User chose to login existing user
+Jul 22, 2025 9:38:41 PM org.example.view.ProfileView showProfileMenu
+INFO: Follower count and list requested.
+Jul 22, 2025 9:38:41 PM org.example.view.ProfileView showProfileMenu
+INFO: Follower count and list is got and displayed
+Jul 22, 2025 9:38:45 PM org.example.view.ProfileView showProfileMenu
+INFO: Following count and list requested.
+Jul 22, 2025 9:38:45 PM org.example.view.ProfileView showProfileMenu
+INFO: Following count and list is got and displayed
+Jul 22, 2025 9:39:07 PM org.example.controller.PostController getPostOfUserController
+INFO: given user's post is returned as List
+Jul 22, 2025 9:40:13 PM org.example.controller.PostController getAllFeed
+INFO: requested All feeds through controller
